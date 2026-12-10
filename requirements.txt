@@ -1,0 +1,2 @@
+# Python standard library only; no pip dependencies.
+# Windows Python must include Tcl/Tk. Install Ollama and a supported vision model separately.
