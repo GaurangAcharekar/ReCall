@@ -4,6 +4,38 @@ A Windows desktop application for returning to interrupted work. ReCall captures
 
 CSE 518 final project by Gaurang Santosh Acharekar, Stony Brook University. The prototype includes activity history, screenshot evidence, task grouping, editable recaps, dark mode, and study instrumentation. Python, Ollama, and model weights are separate dependencies; this repository contains source code and Windows launchers.
 
+## Screenshots
+
+The overview and settings images below show the prototype interface with sample activity. The debugging image comes from a functional walkthrough, not a participant study.
+
+### Activity overview
+
+The overview brings together recent activity, previous context, a suggested next step, and visible changes.
+
+![ReCall activity overview in dark mode](docs/images/overview-dark.png)
+
+<details>
+<summary>View the light theme</summary>
+
+![ReCall activity overview in light mode](docs/images/overview-light.png)
+
+</details>
+
+### Capture preferences
+
+Settings include theme selection, capture interval, capture area, and excluded window titles.
+
+<img src="docs/images/settings.png" alt="ReCall settings showing dark mode and capture preferences" width="680">
+
+<details>
+<summary>View the Python debugging walkthrough</summary>
+
+The Details view presents an AI-generated recap, suggestions, visible observations, and uncertainty. This example identifies a denominator error, but also includes misleading wording about the terminal output. Generated recaps should be checked against the source screenshot; this image is not an accuracy result.
+
+<img src="docs/images/debugging-details.png" alt="ReCall Details view during a Python average-calculation debugging walkthrough" width="760">
+
+</details>
+
 ## First-time setup
 
 1. Install Python 3 for Windows with Tcl/Tk.
