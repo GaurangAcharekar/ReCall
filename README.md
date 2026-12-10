@@ -136,7 +136,7 @@ py -3 -m pip install pyinstaller
 py -3 -m PyInstaller --onefile --windowed --name ReCall desktop.py
 ```
 
-The EXE still requires Ollama and a model. This packaging step has not been tested here.
+The EXE still requires Ollama and a model.
 
 ## Summary response repair
 
